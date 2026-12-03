@@ -43,3 +43,18 @@ Labels: **[F]** fetched source (read 2026-12-02) · **[G]** guess. "Not found" m
 4. **Days 12-14:** emails, write-up.
 
 **Limits:** the demo shows the experience, not that it works on real ultrasound. That needs a ~$3 40 kHz receiver, so it is not $0. Same engine as `KILLER_FEATURE.md` (Hiss); this version is the consumer and pro product framing.
+
+## Other senses checked (2026-12-02)
+| Sense humans lack | Wearable already exists? | Gap left |
+|---|---|---|
+| Heat (thermal vision) | Yes: RealWear Navigator Z1 thermal, SATIR Thermal Vision 256, ThirdEye + FLIR [F] | None |
+| Electric field (live wires) | Yes: SmartVolt clip, Proxxi wristband [F] | None |
+| Magnetic north | Yes: North Sense, Cyborg Nest, 2017 [F] | None |
+| Radio / Wi-Fi | Phone AR apps: NetLens, WiVi [F] | Small |
+| Air flow / drafts | Phone camera app in beta (AirLab) [F] | Small |
+| Polarized light (stress in glass/plastic) | Phone app with a hand-turned filter (PolarCam), industrial cameras [F] | Niche |
+| Infrasound | Earbud body-sensing patent (US20190247010), therapy devices (Sensate) [F]; environmental wearable not found | Unclear use [G] |
+| Smell / gas | **Research only:** pendant prototype for people with no sense of smell, U. Extremadura (Nov 2026) [F]. Researchers say sensor stability and spoilage stages are still unsolved [F] | **Big need, not buildable for $0** |
+| **Ultrasound** | **Wearable always-on version not found** | **Best gap: buildable, demo-able** |
+
+**Verdict:** ultrasound stays the pick. Smell is the biggest unmet need (safety for people who can't smell, spoiled food, gas), but it is a research problem with paid sensors, not a 2-week $0 demo. Putting several senses on one frame is an idea I did not check for prior art [G].
