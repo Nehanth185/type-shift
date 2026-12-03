@@ -58,3 +58,14 @@ Labels: **[F]** fetched source (read 2026-12-02) · **[G]** guess. "Not found" m
 | **Ultrasound** | **Wearable always-on version not found** | **Best gap: buildable, demo-able** |
 
 **Verdict:** ultrasound stays the pick. Smell is the biggest unmet need (safety for people who can't smell, spoiled food, gas), but it is a research problem with paid sensors, not a 2-week $0 demo. Putting several senses on one frame is an idea I did not check for prior art [G].
+
+## "Second brain" on your head or in your brain (2026-12-02)
+| Version | Who already does it | State |
+|---|---|---|
+| Glasses that remember your life and answer questions | Brilliant Labs Halo + Noa AI, launched Oct 27 2026; on-device processing, long-term memory [F businesswire] | Shipping |
+| Pendant that remembers every conversation | Omi ($179, open source), Bee (Amazon, $49.99), Limitless (bought by Meta Dec 2025) [F layer3labs] | Shipping |
+| Ask AI silently, answer in your ear | AlterEgo (MIT spin-out): reads nerve signals of silent speech, not brain data; bone-conduction reply; no launch date [F axios; alterego.io] | Prototype |
+| Brain implant + AI | Neuralink patient Brad Smith uses the implant to move a cursor, plus Grok to draft replies [F MIT Tech Review] | Medical trial, ALS |
+| Read thoughts without surgery | Meta Brain2Qwerty: 29% character error with a lab MEG scanner, 65% with EEG; not real time, tuned per person [F Nature Neuroscience; psypost] | Lab only |
+
+**Verdict:** not a gap. Glasses and pendant versions already ship; "think it and get the answer" is AlterEgo's exact pitch; real thought-reading needs lab scanners or brain surgery. A 16-year-old can't build an implant (surgery, medical approval), and a $0 demo would be voice Q&A on glasses, which is what Halo, Meta and this repo's Ask app already do.
