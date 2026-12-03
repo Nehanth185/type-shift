@@ -86,3 +86,14 @@ Labels: **[F]** fetched source (read 2026-12-02) · **[G]** guess. "Not found" m
 **Possible gap: Tip-of-Tongue.** Lab EEG shows a marker when you know something but can't recall it: alpha suppression over the back of the head, averaged over many trials [F Shen et al., J Intelligence 2022, 62 electrodes]. Idea: glasses + a few EEG contacts notice "I'm stuck", and quietly show the likely name or word from what was just said. I found no product doing this (2 searches, not proof) [G]. Unknown: whether it works on a single moment with a few cheap contacts [G]. I found no public tip-of-tongue EEG dataset.
 
 **$0, 2-week option:** train a small inner-speech decoder on the free "Thinking Out Loud" EEG dataset (OpenNeuro ds003626, 10 people, 4 words) and show it beating chance, honestly labeled as lab data. Published best is ~39% vs 25% chance [F], so the demo is "it's real but weak", not mind reading.
+
+## "Limbs slow the brain down": is that true? (2026-12-02)
+- **Thinking itself runs at about 10 bits/s** (perception, action and imagination alike), while the senses take in about 1 billion bits/s [F Zheng & Meister, Neuron 2024; Caltech].
+- **A hand on a mouse already does ~8-10 bits/s** [F Neuralink "Two Years of Telepathy", Jan 2026].
+- **Best brain implant: 11.32 bits/s** cursor control, company report, not peer reviewed [F Neuralink, Oct 2026; interestingengineering].
+- **Speech implants:** 62 and 78 words/min vs ~160 in normal talk [F Nature 2023; WIRED; Guinness].
+- **Best headset (EEG, flashing-target speller):** ~325 bits/min ≈ 5.4 bits/s average in a cued lab task [F TRCA, IEEE TBME 2017].
+- **Wristband (nerve signals):** handwriting 20.9 words/min vs ~36 on a phone keyboard [F Nature 2025; The Register].
+- **Eyes + muscle click:** 47% faster typing than eye-gaze alone [F Control Bionics paper].
+
+**Takeaway:** for a healthy person, hands are not the bottleneck; thought speed (~10 bits/s) is, and a hand already roughly matches it. Brain interfaces today mostly *restore* speed for paralyzed people; they don't beat healthy hands. The only way to go "faster than thought" is to get more done per bit: AI that turns one small intent into a whole action (Neuralink's "teleporting cursor", Grok drafting replies [F]). That makes the product question "how much does one bit of intent accomplish?", not "how do I skip my hands?" [G].
