@@ -69,3 +69,20 @@ Labels: **[F]** fetched source (read 2026-12-02) · **[G]** guess. "Not found" m
 | Read thoughts without surgery | Meta Brain2Qwerty: 29% character error with a lab MEG scanner, 65% with EEG; not real time, tuned per person [F Nature Neuroscience; psypost] | Lab only |
 
 **Verdict:** not a gap. Glasses and pendant versions already ship; "think it and get the answer" is AlterEgo's exact pitch; real thought-reading needs lab scanners or brain surgery. A 16-year-old can't build an implant (surgery, medical approval), and a $0 demo would be voice Q&A on glasses, which is what Halo, Meta and this repo's Ask app already do.
+
+## Thought-reading without surgery: research (2026-12-02)
+| Method | Best result found | Wearable? |
+|---|---|---|
+| fMRI (hospital scanner) | Rebuilds the gist of imagined stories as sentences; needs the person's cooperation to train and use [F Tang & Huth, Nat Neurosci 2023] | No |
+| MEG (lab scanner) | Typed sentences: 29% letters wrong on average, 18% for best people; not real time, tuned per person [F Meta Brain2Qwerty, Nat Neurosci 2026; psypost] | No |
+| Wearable OPM-MEG | Works in an office without a shielded room, but inside a 2.4 m coil frame; 9-target speller [F bioRxiv Jul 2026] | Head yes, room no |
+| EEG (headset) | Inner speech: 39% on 4 words (chance 25%), 21-26% on 8 words (chance 12.5%) [F arXiv 2611.02180]; 65% letters wrong on typing [F Brain2Qwerty] | Yes |
+| Consumer EEG | Focus and "brain battery" only: Neurable headphones; FDA-cleared in-ear EEG (NAOX) [F neurable.com; naox.tech] | Yes |
+| Ultrasound | Merge Labs (Sam Altman, $252M, Jan 2026); researchers say it is early [F WIRED; Nature news] | Not yet |
+| Nerve/muscle signals (not brain) | AlterEgo 92% median word accuracy on silent speech (2018 paper) [F MIT]; Meta wristband handwriting 20.9 words/min [F Nature 2025] | Yes |
+
+**Takeaway:** a headset can't read open-ended thoughts today. It can tell a few words apart (barely above chance) or read a general state (focus, alpha rhythm). The working "think it" devices read nerves to muscles, not the brain.
+
+**Possible gap: Tip-of-Tongue.** Lab EEG shows a marker when you know something but can't recall it: alpha suppression over the back of the head, averaged over many trials [F Shen et al., J Intelligence 2022, 62 electrodes]. Idea: glasses + a few EEG contacts notice "I'm stuck", and quietly show the likely name or word from what was just said. I found no product doing this (2 searches, not proof) [G]. Unknown: whether it works on a single moment with a few cheap contacts [G]. I found no public tip-of-tongue EEG dataset.
+
+**$0, 2-week option:** train a small inner-speech decoder on the free "Thinking Out Loud" EEG dataset (OpenNeuro ds003626, 10 people, 4 words) and show it beating chance, honestly labeled as lab data. Published best is ~39% vs 25% chance [F], so the demo is "it's real but weak", not mind reading.
